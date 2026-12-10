@@ -4,8 +4,8 @@ using System.IO.Ports;
 using UnityEditor;
 using UnityEngine;
 
-[CustomEditor(typeof(SerialCommunicationPoC))]
-public class SerialCommunicationPoCEditor : Editor
+[CustomEditor(typeof(PoC_SerialCommunication))]
+public class PoC_SerialCommunicationEditor : Editor
 {
     private string[] _ports;
     private readonly int[] _baudRates =
@@ -22,7 +22,7 @@ public class SerialCommunicationPoCEditor : Editor
     {
         serializedObject.Update();
 
-        var poc = (SerialCommunicationPoC)target;
+        var poc = (PoC_SerialCommunication)target;
 
         var portName = serializedObject.FindProperty("portName");
         var baudRate = serializedObject.FindProperty("baudRate");

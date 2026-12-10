@@ -391,6 +391,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SerialCommunicationPoC
   portName: COM11
   baudRate: 115200
+  parity: 0
+  dataBits: 8
+  stopBits: 1
+  handshake: 0
   testMessage: Hello from Unity!
 --- !u!4 &765241972
 Transform:

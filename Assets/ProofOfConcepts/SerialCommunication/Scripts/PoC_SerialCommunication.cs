@@ -4,8 +4,10 @@ using System.Threading;
 using System.Collections.Concurrent;
 using UnityEngine;
 
-public class SerialCommunicationPoC : MonoBehaviour
+public class PoC_SerialCommunication : MonoBehaviour
 {
+    public event Action<string> OnMessageReceived;
+
     [Header("Serial Port Settings")]
     [SerializeField] private string portName;
     [SerializeField] private int baudRate = 115200;
@@ -27,6 +29,8 @@ public class SerialCommunicationPoC : MonoBehaviour
 
     private void Start()
     {
+        Application.runInBackground = true;
+
         foreach (string port in SerialPort.GetPortNames())
         {
             Debug.Log($"Available port: {port}");
@@ -60,6 +64,7 @@ public class SerialCommunicationPoC : MonoBehaviour
             };
 
             _serialPort.Open();
+            _serialPort.DiscardInBuffer();
 
             _continue = true;
 
@@ -84,7 +89,7 @@ public class SerialCommunicationPoC : MonoBehaviour
             try
             {
                 string message = port.ReadLine();
-                _messages.Enqueue($"RX: {message}");
+                _messages.Enqueue(message);
             }
             catch (TimeoutException) { }
             catch (Exception exception)
@@ -100,8 +105,9 @@ public class SerialCommunicationPoC : MonoBehaviour
     private void Update()
     {
         while (_messages.TryDequeue(out string message))
-        {
+        {   
             Debug.Log(message);
+            OnMessageReceived?.Invoke(message);
         }
     }
 
