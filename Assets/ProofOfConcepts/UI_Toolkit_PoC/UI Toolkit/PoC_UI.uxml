@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/ProofOfConcepts/UI_Toolkit_PoC/UI%20Toolkit/PoC_UI_Style.uss?fileID=7433441132597879392&amp;guid=f03cf0104646f0a40b0ac6ab05246678&amp;type=3#PoC_UI_Style"/>
+    <ui:TabView name="main-tab-view" style="flex-direction: column; align-content: flex-start; min-width: auto; min-height: auto;">
+        <ui:Tab label="HomeScreen" name="home-screen-tab" style="min-width: auto; min-height: auto;"/>
+        <ui:Tab label="Map" name="map-tab" style="min-height: auto;"/>
+        <ui:Tab label="Settings" name="settings-tab"/>
+    </ui:TabView>
+</ui:UXML>

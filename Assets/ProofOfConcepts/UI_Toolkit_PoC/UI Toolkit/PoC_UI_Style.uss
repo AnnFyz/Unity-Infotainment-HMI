@@ -1,0 +1,48 @@
+
+.unity-tab-view {
+    flex-grow: 1;
+    background-color: #121212;
+}
+
+.unity-tab__header {
+    min-width: 180px;
+    min-height: 64px;
+
+    background-color: #1a1a1a;
+    border-radius: 0;
+}
+
+.unity-tab__header-label {
+    font-size: 24px;
+    color: #aaaaaa;
+    -unity-font-style: normal;
+}
+
+/* Hovered tab */
+.unity-tab__header:hover {
+    background-color: #252525;
+}
+
+/* Active tab */
+.unity-tab__header:checked {
+    background-color: #303030;
+}
+
+.unity-tab__header:checked .unity-tab__header-label {
+    color: #ffffff;
+}
+
+/* Selection indicator */
+.unity-tab__header-underline {
+    height: 2px;
+    background-color: #333333;
+}
+
+.unity-tab__header:checked > .unity-tab__header-underline {
+    background-color: #ffffff;
+}
+
+/* Navigation focus */
+.unity-tab__header:focus {
+    background-color: #484848;
+}
