@@ -1,0 +1,91 @@
+.main-menu {
+    flex-grow: 1;
+    flex-direction: row;
+    align-items: stretch;
+    background-color: rgb(18, 18, 18);
+}
+
+.main-menu .unity-tab-view__content-viewport {
+    width: 220px;
+    flex-direction: column;
+    flex-shrink: 0;
+    align-self: stretch;
+    justify-content: flex-start;
+    background-color: rgb(28, 28, 28);
+}
+
+.main-menu .unity-tab-view__header-container {
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 0;
+    justify-content: flex-start;
+    align-items: stretch;
+}
+
+.main-menu .unity-tab__header {
+    width: 220px;
+    height: 90px;
+    flex-shrink: 0;
+    background-color: rgb(28, 28, 28);
+    border-width: 3px;
+    border-color: transparent;
+}
+
+.main-menu .unity-tab__header-label {
+    font-size: 24px;
+    color: rgb(191, 201, 214);
+}
+
+.main-menu .unity-tab__header:hover {
+    background-color: rgb(48, 48, 48);
+}
+
+.main-menu .unity-tab__header:checked {
+    background-color: rgb(52, 70, 92);
+}
+
+.main-menu .unity-tab__header:checked .unity-tab__header-label {
+    color: white;
+}
+
+.main-menu .unity-tab__header:focus {
+    border-color: rgb(128, 193, 255);
+}
+
+.main-menu .unity-tab__header:checked:focus {
+    background-color: rgb(52, 70, 92);
+    border-color: rgb(128, 193, 255);
+}
+
+.main-menu .unity-tab__header-underline {
+    display: none;
+}
+
+.main-menu .unity-tab-view__previous-button {
+    display: none;
+}
+
+.main-menu .unity-tab-view__next-button,
+.main-menu .unity-tab-view__next-button {
+    display: none;
+}
+
+.main-menu .unity-tab-view__content-container {
+    flex-grow: 1;
+    background-color: rgb(18, 18, 18);
+}
+
+.main-menu .unity-tab {
+    flex-grow: 1;
+}
+
+.main-menu .unity-tab__content-container {
+    flex-grow: 1;
+}
+
+.four-cell-layout-instance {
+    flex-grow: 1;
+}
+
+.four {
+}

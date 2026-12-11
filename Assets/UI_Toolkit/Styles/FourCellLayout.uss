@@ -1,0 +1,87 @@
+.four-cell-layout {
+    flex-grow: 1;
+    flex-direction: column;
+    padding: 8px;
+}
+
+.four-cell-layout-instance {
+    flex-grow: 1;
+}
+
+.four-cell-layout__row {
+    flex-grow: 1;
+    flex-basis: 0;
+    flex-direction: row;
+}
+
+.four-cell-layout__cell {
+    flex-grow: 1;
+    flex-basis: 0;
+
+    margin: 8px;
+    padding: 16px;
+
+    background-color: #242424;
+    border-radius: 12px;
+
+    border-width: 3px;
+    border-color: transparent;
+}
+
+.four-cell-layout__cell:hover {
+    background-color: #303030;
+}
+
+.four-cell-layout__cell:focus {
+    border-color: #80c1ff;
+}
+
+.four-cell-layout__cell--selected {
+    background-color: #34465c;
+}
+
+.feature-page {
+    flex-grow: 1;
+    flex-direction: column;
+}
+
+.feature-page__detail {
+    flex-grow: 1;
+    display: none;
+
+    margin: 16px;
+    padding: 16px;
+
+    background-color: #242424;
+    border-radius: 12px;
+}
+
+.feature-page__content {
+    flex-grow: 1;
+}
+
+.feature-page__back-button {
+    width: 120px;
+    height: 50px;
+    margin-bottom: 16px;
+}
+
+/* Hide inactive rows and cells. */
+
+.feature-page--expanded .four-cell-layout__row {
+    display: none;
+}
+
+.feature-page--expanded .four-cell-layout__cell {
+    display: none;
+}
+
+/* Display the selected row and cell. */
+
+.feature-page--expanded .four-cell-layout__row--active {
+    display: flex;
+}
+
+.feature-page--expanded .four-cell-layout__cell--active {
+    display: flex;
+}

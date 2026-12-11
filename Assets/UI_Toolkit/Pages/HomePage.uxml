@@ -1,0 +1,5 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="FourCellLayout" src="project://database/Assets/UI_Toolkit/Templates/FourCellLayout.uxml?fileID=9197481963319205126&amp;guid=16f58be1813767742b0145f3b99472f2&amp;type=3#FourCellLayout"/>
+    <Style src="project://database/Assets/UI_Toolkit/Styles/FourCellLayout.uss?fileID=7433441132597879392&amp;guid=6a25fdcf08c550a468c483323c08876f&amp;type=3#FourCellLayout"/>
+    <ui:Instance template="FourCellLayout" data-source="project://database/Assets/Data/Pages/Home_Page_DA.asset?fileID=11400000&amp;guid=ff2afd789109f0c458b052821e777e1d&amp;type=2#Home_Page_DA" class="four-cell-layout-instance"/>
+</ui:UXML>

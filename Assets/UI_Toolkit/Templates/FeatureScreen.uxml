@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Template name="FeatureHeader" src="project://database/Assets/UI_Toolkit/Templates/FeatureHeader.uxml?fileID=9197481963319205126&amp;guid=76842ed332f164b49b42067ebf654774&amp;type=3#FeatureHeader"/>
+    <Style src="project://database/Assets/UI_Toolkit/Styles/Feature.uss?fileID=7433441132597879392&amp;guid=43f55eaf089ec9f4a87cfb4e55114bbd&amp;type=3#Feature"/>
+    <ui:VisualElement class="feature-screen">
+        <ui:Instance template="FeatureHeader" class="feature-screen"/>
+        <ui:Label name="DetailText" text="Additional information" class="feature-screen__text">
+            <Bindings>
+                <ui:DataBinding property="text" data-source-path="DetailText" binding-mode="ToTarget"/>
+            </Bindings>
+        </ui:Label>
+    </ui:VisualElement>
+</ui:UXML>

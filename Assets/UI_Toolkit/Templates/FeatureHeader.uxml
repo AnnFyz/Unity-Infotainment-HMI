@@ -1,0 +1,22 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI_Toolkit/Styles/Feature.uss?fileID=7433441132597879392&amp;guid=43f55eaf089ec9f4a87cfb4e55114bbd&amp;type=3#Feature"/>
+    <ui:VisualElement data-source-type="FeatureData, Assembly-CSharp" name="VisualElement" class="feature-header">
+        <ui:Image name="Icon" class="feature-header__icon">
+            <Bindings>
+                <ui:DataBinding property="vectorImage" data-source-path="Icon" binding-mode="ToTarget"/>
+            </Bindings>
+        </ui:Image>
+        <ui:VisualElement class="feature-header__info">
+            <ui:Label name="Title" text="Title" class="feature-header__title">
+                <Bindings>
+                    <ui:DataBinding property="text" data-source-path="Title" binding-mode="ToTarget"/>
+                </Bindings>
+            </ui:Label>
+            <ui:Label name="Description" text="Description" class="feature-header__description">
+                <Bindings>
+                    <ui:DataBinding property="text" data-source-path="Description" binding-mode="ToTarget"/>
+                </Bindings>
+            </ui:Label>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

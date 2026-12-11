@@ -1,0 +1,28 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Template name="FeatureCell" src="project://database/Assets/UI_Toolkit/Templates/FeatureCell.uxml?fileID=9197481963319205126&amp;guid=46ba4131abe4b3f4490e1ef183d51d7f&amp;type=3#FeatureCell"/>
+    <Style src="project://database/Assets/UI_Toolkit/Styles/FourCellLayout.uss?fileID=7433441132597879392&amp;guid=6a25fdcf08c550a468c483323c08876f&amp;type=3#FourCellLayout"/>
+    <ui:VisualElement class="feature-page">
+        <ui:VisualElement name="CellContainer" data-source-type="FeaturePageData, Assembly-CSharp" class="four-cell-layout">
+            <ui:VisualElement class="four-cell-layout__row">
+                <ui:VisualElement name="Cell1" focusable="true" tabindex="0" data-source-path="Cell1" class="four-cell-layout__cell">
+                    <ui:Instance template="FeatureCell" class="feature-cell-instance"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="Cell2" focusable="true" tabindex="0" data-source-path="Cell2" class="four-cell-layout__cell">
+                    <ui:Instance template="FeatureCell" class="feature-cell-instance"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="four-cell-layout__row">
+                <ui:VisualElement name="Cell3" focusable="true" tabindex="0" data-source-path="Cell3" class="four-cell-layout__cell">
+                    <ui:Instance template="FeatureCell" class="feature-cell-instance"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="Cell4" focusable="true" tabindex="0" data-source-path="Cell4" class="four-cell-layout__cell">
+                    <ui:Instance template="FeatureCell" class="feature-cell-instance"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="DetailView" class="feature-page__detail">
+            <ui:Button name="BackButton" text="Back" class="feature-page__back-button"/>
+            <ui:VisualElement name="DetailContent" class="feature-page__content"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

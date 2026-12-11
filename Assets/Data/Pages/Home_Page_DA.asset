@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 729d0f31184294a4aac6a1eb8a4a801c, type: 3}
+  m_Name: Home_Page_DA
+  m_EditorClassIdentifier: Assembly-CSharp::FeaturePageData
+  Cell1: {fileID: 11400000, guid: b22ab0f0c71072440b340f17ec177ad5, type: 2}
+  Cell2: {fileID: 11400000, guid: ca1299586a9294a4eb9f53f6eb020105, type: 2}
+  Cell3: {fileID: 11400000, guid: a1bdff2285ca39d40bafbb73383bb30e, type: 2}
+  Cell4: {fileID: 11400000, guid: 10e1ec2792469e24fbbdfd5a113985e4, type: 2}

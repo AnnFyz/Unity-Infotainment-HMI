@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Template name="FeatureHeader" src="project://database/Assets/UI_Toolkit/Templates/FeatureHeader.uxml?fileID=9197481963319205126&amp;guid=76842ed332f164b49b42067ebf654774&amp;type=3#FeatureHeader"/>
+    <ui:Template name="FeatureScreen" src="project://database/Assets/UI_Toolkit/Templates/FeatureScreen.uxml?fileID=9197481963319205126&amp;guid=58e0c5a4411c24940a643445ccbb48e9&amp;type=3#FeatureScreen"/>
+    <Style src="project://database/Assets/UI_Toolkit/Styles/Feature.uss?fileID=7433441132597879392&amp;guid=43f55eaf089ec9f4a87cfb4e55114bbd&amp;type=3#Feature"/>
+    <ui:VisualElement class="feature-cell">
+        <ui:VisualElement name="CellPreview" class="feature-cell__preview">
+            <ui:Instance template="FeatureHeader"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="DetailView" class="feature-cell__detail">
+            <ui:Button name="BackButton" text="← Back" class="feature-cell__back-button"/>
+            <ui:Instance template="FeatureScreen" class="feature-cell__screen"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
