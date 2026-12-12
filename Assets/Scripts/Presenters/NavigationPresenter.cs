@@ -144,8 +144,7 @@ public class NavigationPresenter : MonoBehaviour, HMIInputActions.INavigationAct
         switch (_model.CurrentArea)
         {
             case NavigationArea.MainMenu:
-                if (direction > 0)
-                    FocusContentCell(0);
+                FocusContentCell(direction > 0 ? 0 : _view.CellCount - 1);
                 break;
 
             case NavigationArea.ContentGrid:

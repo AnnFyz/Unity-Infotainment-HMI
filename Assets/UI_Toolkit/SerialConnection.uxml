@@ -1,0 +1,31 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI_Toolkit/Styles/SerialConnection.uss?fileID=7433441132597879392&amp;guid=d897d402b0ebb58478f2d76e5bf2a192&amp;type=3#SerialConnection"/>
+    <ui:VisualElement name="SerialConnectionRoot" picking-mode="Ignore" class="serial-connection-root">
+    <ui:Button name="SerialConnectionButton" class="serial-connection__launcher">
+        <ui:Label text="Serial Connection" picking-mode="Ignore"/>
+        <ui:Label name="LauncherConnectionStatus" text="● Disconnected" class="serial-connection__launcher-status" picking-mode="Ignore"/>
+    </ui:Button>
+<ui:VisualElement name="SerialConnectionScreen" class="serial-connection">
+            <ui:VisualElement class="serial-connection__panel">
+                <ui:VisualElement class="serial-connection__header">
+                    <ui:Label name="Title" text="Serial Connection" class="serial-connection__title"/>
+                    <ui:Button name="CloseButton" text="Close" class="serial-connection__button serial-connection__button--secondary"/>
+                </ui:VisualElement>
+                <ui:Label text="Configure the Rotary Board connection." class="serial-connection__description"/>
+                <ui:VisualElement name="ConnectionSettings" class="serial-connection__settings">
+                    <ui:DropdownField name="PortDropdown" label="COM Port" class="serial-connection__field"/>
+                    <ui:DropdownField name="BaudRateDropdown" label="Baud Rate" class="serial-connection__field"/>
+                    <ui:DropdownField name="ParityDropdown" label="Parity" class="serial-connection__field"/>
+                    <ui:DropdownField name="DataBitsDropdown" label="Data Bits" class="serial-connection__field"/>
+                    <ui:DropdownField name="StopBitsDropdown" label="Stop Bits" class="serial-connection__field"/>
+                    <ui:DropdownField name="HandshakeDropdown" label="Handshake" class="serial-connection__field"/>
+                    <ui:Button name="RefreshPortsButton" text="Refresh Ports" class="serial-connection__button serial-connection__button--secondary serial-connection__refresh"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="serial-connection__footer">
+                    <ui:Label name="ConnectionStatus" text="Disconnected" class="serial-connection__status"/>
+                    <ui:Button name="ConnectButton" text="Connect" class="serial-connection__button serial-connection__button--primary"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -2,6 +2,7 @@
     <ui:Template name="HomePage" src="project://database/Assets/UI_Toolkit/Pages/HomePage.uxml?fileID=9197481963319205126&amp;guid=65f6022a8e3ad8845adc84e6761c4b00&amp;type=3#HomePage"/>
     <ui:Template name="MapPage" src="project://database/Assets/UI_Toolkit/Pages/MapPage.uxml?fileID=9197481963319205126&amp;guid=8ab0cd2d775190f479eaee9de0942ca7&amp;type=3#MapPage"/>
     <ui:Template name="MusicPage" src="project://database/Assets/UI_Toolkit/Pages/MusicPage.uxml?fileID=9197481963319205126&amp;guid=58d9a7167317276439b1384b7077c1f4&amp;type=3#MusicPage"/>
+    <ui:Template name="SerialConnection" src="project://database/Assets/UI_Toolkit/SerialConnection.uxml?fileID=9197481963319205126&amp;guid=ed92af17f7ab21f408821885c49a7873&amp;type=3#SerialConnection"/>
     <ui:Template name="SettingsPage" src="project://database/Assets/UI_Toolkit/Pages/SettingsPage.uxml?fileID=9197481963319205126&amp;guid=3fd7678f317469f429243ea9b07a8b9d&amp;type=3#SettingsPage"/>
     <ui:Template name="VehiclePage" src="project://database/Assets/UI_Toolkit/Pages/VehiclePage.uxml?fileID=9197481963319205126&amp;guid=75b841a82bc93e84699c50705e1c3e02&amp;type=3#VehiclePage"/>
     <Style src="project://database/Assets/UI_Toolkit/Styles/Infotainment.uss?fileID=7433441132597879392&amp;guid=4ebbf661a02d8144d91d2f13268fe4f4&amp;type=3#Infotainment"/>
@@ -22,4 +23,5 @@
             <ui:Instance template="SettingsPage" name="SettingsPage" class="four-cell-layout-instance"/>
         </ui:Tab>
     </ui:TabView>
+    <ui:Instance template="SerialConnection" name="SerialConnection" picking-mode="Ignore" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0;"/>
 </ui:UXML>

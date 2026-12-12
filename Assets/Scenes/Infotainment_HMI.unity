@@ -389,7 +389,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b9045c055a4c07146baf4f2545c162ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationPresenter
-  _view: {fileID: 0}
+  _view: {fileID: 1114054610}
 --- !u!4 &803639758
 Transform:
   m_ObjectHideFlags: 0
@@ -397,6 +397,71 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 803639756}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1113911060
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1113911063}
+  - component: {fileID: 1113911062}
+  - component: {fileID: 1113911061}
+  m_Layer: 0
+  m_Name: RotaryBoardInput
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1113911061
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1113911060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cde6e5b008df8f4b8bba2c98693b524, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotaryBoardInputAdapter
+  _inputSourceComponent: {fileID: 1113911062}
+--- !u!114 &1113911062
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1113911060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1e6df815723a2d4aa11975d91e59202, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SerialInputHandler
+  portName: COM11
+  baudRate: 115200
+  parity: 0
+  dataBits: 8
+  stopBits: 1
+  handshake: 0
+  testMessage: Hello from Unity!
+--- !u!4 &1113911063
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1113911060}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -416,6 +481,8 @@ GameObject:
   - component: {fileID: 1114054608}
   - component: {fileID: 1114054607}
   - component: {fileID: 1114054609}
+  - component: {fileID: 1114054610}
+  - component: {fileID: 1114054611}
   m_Layer: 5
   m_Name: Infotainment
   m_TagString: Untagged
@@ -508,6 +575,31 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a6c9e489e9d8c84782a11113b7d6a6d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FeaturePageView
+--- !u!114 &1114054610
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1114054606}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eddff4ccfa1ca4e4ca7d7fb499b773ed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NavigationView
+--- !u!114 &1114054611
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1114054606}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71a6512002b613142bdb6c5eb0944334, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SerialConnectionView
+  _handler: {fileID: 1113911062}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -516,3 +608,4 @@ SceneRoots:
   - {fileID: 619394802}
   - {fileID: 803639758}
   - {fileID: 1114054608}
+  - {fileID: 1113911063}

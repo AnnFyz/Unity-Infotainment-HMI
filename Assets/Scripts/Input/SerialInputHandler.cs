@@ -19,6 +19,13 @@ public class SerialInputHandler : MonoBehaviour, IInputSource
     [SerializeField] private StopBits stopBits = StopBits.One;
     [SerializeField] private Handshake handshake = Handshake.None;
 
+    public string PortName => portName;
+    public int BaudRate => baudRate;
+    public Parity PortParity => parity;
+    public int DataBits => dataBits;
+    public StopBits PortStopBits => stopBits;
+    public Handshake PortHandshake => handshake;
+
     [Header("Test Message")]
     [SerializeField] private string testMessage = "Hello from Unity!";
 
@@ -34,10 +41,8 @@ public class SerialInputHandler : MonoBehaviour, IInputSource
     {
         Application.runInBackground = true;
 
-        foreach (string port in SerialPort.GetPortNames())
-        {
-            Debug.Log($"Available port: {port}");
-        }
+        if (!string.IsNullOrEmpty(portName))
+            Connect();
     }
 
     private void Update()
@@ -109,6 +114,21 @@ public class SerialInputHandler : MonoBehaviour, IInputSource
         }
     }
 
+    public void Connect(string port, int baud, Parity selectedParity, int bits, StopBits selectedStopBits, Handshake selectedHandshake)
+    {
+        if (IsConnected)
+            return;
+
+        portName = port;
+        baudRate = baud;
+        parity = selectedParity;
+        dataBits = bits;
+        stopBits = selectedStopBits;
+        handshake = selectedHandshake;
+
+        Connect();
+    }
+
     private void Read(SerialPort port)
     {
         while (_continue)
@@ -162,6 +182,11 @@ public class SerialInputHandler : MonoBehaviour, IInputSource
     private void OnDisable()
     {
         Disconnect();
+    }
+
+    public string[] GetAvailablePorts()
+    {
+        return SerialPort.GetPortNames();
     }
 }
 
