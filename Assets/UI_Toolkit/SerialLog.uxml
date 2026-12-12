@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI_Toolkit/Styles/SerialLog.uss?fileID=7433441132597879392&amp;guid=1ce3a1c7f70a8d7479c920a4b7778552&amp;type=3#SerialLog"/>
+    <ui:VisualElement name="SerialLogRoot" picking-mode="Ignore" class="serial-log">
+        <ui:VisualElement name="SerialLogPanel" class="serial-log__panel">
+            <ui:Label text="Serial Log" class="serial-log__title"/>
+            <ui:ScrollView name="SerialLogScrollView" class="serial-log__scroll-view">
+                <ui:Label name="SerialLogOutput" class="serial-log__output"/>
+            </ui:ScrollView>
+        </ui:VisualElement>
+        <ui:Button name="ToggleLogButton" text="Show Log" class="serial-log__toggle"/>
+    </ui:VisualElement>
+</ui:UXML>

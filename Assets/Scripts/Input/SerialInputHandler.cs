@@ -49,6 +49,7 @@ public class SerialInputHandler : MonoBehaviour, IInputSource
     {
         while (_messages.TryDequeue(out string message))
         {
+            OnMessageReceived?.Invoke(message);
             HMIInputEvent inputEvent;
 
             try

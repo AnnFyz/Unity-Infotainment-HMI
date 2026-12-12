@@ -483,6 +483,7 @@ GameObject:
   - component: {fileID: 1114054609}
   - component: {fileID: 1114054610}
   - component: {fileID: 1114054611}
+  - component: {fileID: 1114054612}
   m_Layer: 5
   m_Name: Infotainment
   m_TagString: Untagged
@@ -599,6 +600,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 71a6512002b613142bdb6c5eb0944334, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SerialConnectionView
+  _handler: {fileID: 1113911062}
+--- !u!114 &1114054612
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1114054606}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f89d5cadfb4148341bbe5a9c5a488a4b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SerialLogView
   _handler: {fileID: 1113911062}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
