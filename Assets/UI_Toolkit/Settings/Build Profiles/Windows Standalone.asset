@@ -20,8 +20,11 @@ MonoBehaviour:
     rid: 7522720197122981890
   m_ActivePlatformGuid: 
   m_AdditionalPlatformBuildSettings: []
-  m_OverrideGlobalSceneList: 0
-  m_Scenes: []
+  m_OverrideGlobalSceneList: 1
+  m_Scenes:
+  - m_enabled: 1
+    m_path: Assets/Scenes/Infotainment_HMI.unity
+    m_guid: 5611b3d2345d2404b93b8ef112d41222
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:

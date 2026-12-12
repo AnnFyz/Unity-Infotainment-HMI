@@ -5,8 +5,12 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Infotainment_HMI.unity
+    guid: 5611b3d2345d2404b93b8ef112d41222
   m_configObjects:
+    com.unity.input.settings: {fileID: 11400000, guid: 617a179f5c2a6ce488827da7c3228dbe, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 6f9bdfbc957a00548b19c890620536be, type: 3}

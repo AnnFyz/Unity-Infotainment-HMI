@@ -37,7 +37,7 @@ public struct RotaryBoardState : IInputStateTypeInfo
 [UnityEditor.InitializeOnLoad]
 #endif
 
-[InputControlLayout(displayName = "Rotary Board", stateType = typeof(RotaryBoardState))]
+[InputControlLayout(displayName = "Rotary Board", stateType = typeof(RotaryBoardState), canRunInBackground = true)]
 public class RotaryBoardDevice : InputDevice
 {
     public ButtonControl clockwise { get; private set; }
