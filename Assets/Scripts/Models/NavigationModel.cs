@@ -9,8 +9,7 @@ namespace HMI.Models
 
     public class NavigationModel
     {
-        public NavigationArea CurrentArea { get; set; }
-            = NavigationArea.MainMenu;
+        public NavigationArea CurrentArea { get; set; } = NavigationArea.MainMenu;
 
         public int ActiveTabIndex { get; set; }
 
