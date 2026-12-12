@@ -25,8 +25,7 @@ public class FeaturePageView : MonoBehaviour
 
         _uiVersion = version;
 
-        var pages = root.Query<VisualElement>(
-            className: "feature-page").ToList();
+        var pages = root.Query<VisualElement>(className: "feature-page").ToList();
 
         foreach (var page in pages)
         {
@@ -43,30 +42,20 @@ public class FeaturePageView : MonoBehaviour
             var preview = cell.Q("CellPreview");
             var backButton = cell.Q<Button>("BackButton");
 
-            void SetExpanded(bool expanded)
-            {
-                page.EnableInClassList("feature-page--expanded", expanded);
-                cell.parent.EnableInClassList("four-cell-layout__row--active", expanded);
-                cell.EnableInClassList("four-cell-layout__cell--active", expanded);
-
-                if (expanded)
-                    backButton.Focus();
-                else
-                    cell.Focus();
-            }
-
-            preview.RegisterCallback<ClickEvent>(_ => SetExpanded(true));
-
-            cell.RegisterCallback<NavigationSubmitEvent>(evt =>
-            {
-                if (evt.target != cell)
-                    return;
-
-                SetExpanded(true);
-                evt.StopPropagation();
-            });
-
-            backButton.clicked += () => SetExpanded(false);
+            preview.RegisterCallback<ClickEvent>(_ => SetExpanded(page, cell, true));
+            backButton.clicked += () => SetExpanded(page, cell, false);
         }
+    }
+
+    public void SetExpanded(VisualElement page, VisualElement cell, bool expanded)
+    {
+        page.EnableInClassList("feature-page--expanded", expanded);
+        cell.parent.EnableInClassList("four-cell-layout__row--active", expanded);
+        cell.EnableInClassList("four-cell-layout__cell--active", expanded);
+
+        if (expanded)
+            cell.Q<Button>("BackButton").Focus();
+        else
+            cell.Focus();
     }
 }

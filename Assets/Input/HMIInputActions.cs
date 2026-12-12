@@ -143,6 +143,26 @@ namespace HMI.Input
                     ""interactions"": """",
                     ""initialStateCheck"": false,
                     ""priority"": 0
+                },
+                {
+                    ""name"": ""MoveRight"",
+                    ""type"": ""Button"",
+                    ""id"": ""571da90c-3434-4c15-9718-6f19a28c1b09"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false,
+                    ""priority"": 0
+                },
+                {
+                    ""name"": ""MoveLeft"",
+                    ""type"": ""Button"",
+                    ""id"": ""2e43737f-2b51-4904-8b11-56103a55f5ab"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false,
+                    ""priority"": 0
                 }
             ],
             ""bindings"": [
@@ -159,30 +179,8 @@ namespace HMI.Input
                 },
                 {
                     ""name"": """",
-                    ""id"": ""d481c497-f7e0-4f95-b22f-5d233f40f40b"",
-                    ""path"": ""<RotaryBoardDevice>/right"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""Next"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""8abcb9de-faa5-4159-87e4-1fc7257a48b8"",
-                    ""path"": ""<Keyboard>/rightArrow"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""Next"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""9f66ba3c-4a32-4877-a87f-f06fd7beb896"",
-                    ""path"": ""<Keyboard>/d"",
+                    ""id"": ""3a58319a-d93d-4b42-8600-998b2717af3b"",
+                    ""path"": ""<Keyboard>/e"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -203,30 +201,8 @@ namespace HMI.Input
                 },
                 {
                     ""name"": """",
-                    ""id"": ""ac24431d-1eb4-4c6c-a533-7f7bffa25844"",
-                    ""path"": ""<RotaryBoardDevice>/left"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""Previous"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""2a3fd1eb-0e22-4315-b8ee-16d78f92a120"",
-                    ""path"": ""<Keyboard>/leftArrow"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""Previous"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""6b6a222f-6a26-4556-a366-57361d0705a6"",
-                    ""path"": ""<Keyboard>/a"",
+                    ""id"": ""67fccd14-e934-4ace-8d78-37370a7d71fd"",
+                    ""path"": ""<Keyboard>/q"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -321,6 +297,72 @@ namespace HMI.Input
                     ""action"": ""Submit"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""cd01b6f6-5d74-44b2-8554-cca032aa4192"",
+                    ""path"": ""<RotaryBoardDevice>/right"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""MoveRight"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""ac00f0cc-d357-4fd5-9650-c48693945862"",
+                    ""path"": ""<Keyboard>/d"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""MoveRight"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""66cbc2b4-55f8-453a-8869-7e5b4377c5fe"",
+                    ""path"": ""<Keyboard>/rightArrow"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""MoveRight"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""5528460a-8f9a-427e-a03a-a2e782c3f745"",
+                    ""path"": ""<RotaryBoardDevice>/left"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""MoveLeft"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""8aa25b50-8a3a-4ff5-883b-02b027eb3371"",
+                    ""path"": ""<Keyboard>/a"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""MoveLeft"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""a5929b61-3c91-4704-871f-7bc6f12b62e1"",
+                    ""path"": ""<Keyboard>/leftArrow"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""MoveLeft"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
                 }
             ]
         }
@@ -334,6 +376,8 @@ namespace HMI.Input
             m_Navigation_MoveUp = m_Navigation.FindAction("MoveUp", throwIfNotFound: true);
             m_Navigation_MoveDown = m_Navigation.FindAction("MoveDown", throwIfNotFound: true);
             m_Navigation_Submit = m_Navigation.FindAction("Submit", throwIfNotFound: true);
+            m_Navigation_MoveRight = m_Navigation.FindAction("MoveRight", throwIfNotFound: true);
+            m_Navigation_MoveLeft = m_Navigation.FindAction("MoveLeft", throwIfNotFound: true);
         }
 
         ~@HMIInputActions()
@@ -419,6 +463,8 @@ namespace HMI.Input
         private readonly InputAction m_Navigation_MoveUp;
         private readonly InputAction m_Navigation_MoveDown;
         private readonly InputAction m_Navigation_Submit;
+        private readonly InputAction m_Navigation_MoveRight;
+        private readonly InputAction m_Navigation_MoveLeft;
         /// <summary>
         /// Provides access to input actions defined in input action map "Navigation".
         /// </summary>
@@ -450,6 +496,14 @@ namespace HMI.Input
             /// Provides access to the underlying input action "Navigation/Submit".
             /// </summary>
             public InputAction @Submit => m_Wrapper.m_Navigation_Submit;
+            /// <summary>
+            /// Provides access to the underlying input action "Navigation/MoveRight".
+            /// </summary>
+            public InputAction @MoveRight => m_Wrapper.m_Navigation_MoveRight;
+            /// <summary>
+            /// Provides access to the underlying input action "Navigation/MoveLeft".
+            /// </summary>
+            public InputAction @MoveLeft => m_Wrapper.m_Navigation_MoveLeft;
             /// <summary>
             /// Provides access to the underlying input action map instance.
             /// </summary>
@@ -491,6 +545,12 @@ namespace HMI.Input
                 @Submit.started += instance.OnSubmit;
                 @Submit.performed += instance.OnSubmit;
                 @Submit.canceled += instance.OnSubmit;
+                @MoveRight.started += instance.OnMoveRight;
+                @MoveRight.performed += instance.OnMoveRight;
+                @MoveRight.canceled += instance.OnMoveRight;
+                @MoveLeft.started += instance.OnMoveLeft;
+                @MoveLeft.performed += instance.OnMoveLeft;
+                @MoveLeft.canceled += instance.OnMoveLeft;
             }
 
             /// <summary>
@@ -517,6 +577,12 @@ namespace HMI.Input
                 @Submit.started -= instance.OnSubmit;
                 @Submit.performed -= instance.OnSubmit;
                 @Submit.canceled -= instance.OnSubmit;
+                @MoveRight.started -= instance.OnMoveRight;
+                @MoveRight.performed -= instance.OnMoveRight;
+                @MoveRight.canceled -= instance.OnMoveRight;
+                @MoveLeft.started -= instance.OnMoveLeft;
+                @MoveLeft.performed -= instance.OnMoveLeft;
+                @MoveLeft.canceled -= instance.OnMoveLeft;
             }
 
             /// <summary>
@@ -592,6 +658,20 @@ namespace HMI.Input
             /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
             /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
             void OnSubmit(InputAction.CallbackContext context);
+            /// <summary>
+            /// Method invoked when associated input action "MoveRight" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+            /// </summary>
+            /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+            /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+            /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+            void OnMoveRight(InputAction.CallbackContext context);
+            /// <summary>
+            /// Method invoked when associated input action "MoveLeft" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+            /// </summary>
+            /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+            /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+            /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+            void OnMoveLeft(InputAction.CallbackContext context);
         }
     }
 }
