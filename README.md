@@ -32,6 +32,8 @@ The navigation follows the [Model–View–Presenter (MVP) pattern](https://lear
 
 ![Architecture Diagram](Documentation/ArchitectureDiagram.svg)
 
+![Architecture Diagram](Documentation/UIArchitectureDiagram.svg)
+
 ## HMI & Input Mapping
 
 Inspired by the modular, data-driven app
