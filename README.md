@@ -1,6 +1,6 @@
 # Unity Infotainment HMI
 
-Automotive infotainment prototype developed as a technical assignment for IDEENION Automobil AG. The HMI demonstrates serial communication, decoupled input handling and data-driven UI navigation.
+Automotive infotainment prototype. The HMI demonstrates serial communication, decoupled input handling and data-driven UI navigation.
 
 **Unity:** 6.6 (`6000.7.0f1`) · **Platform:** Windows Standalone (x86-64)  
 **Technologies:** C#, .NET Framework, UI Toolkit (UXML/USS), Unity Input System (1.20.1).
