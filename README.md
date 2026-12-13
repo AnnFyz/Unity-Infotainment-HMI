@@ -32,6 +32,9 @@ The navigation follows the [Model–View–Presenter (MVP) pattern](https://lear
 
 ![Architecture Diagram](Documentation/ArchitectureDiagram.svg)
 
+## UI Architecture
+The UI uses a modular, data-driven architecture with reusable UXML templates, ScriptableObjects for content, USS for styling, and C# for navigation and state management.
+
 ![Architecture Diagram](Documentation/UIArchitectureDiagram.svg)
 
 ## HMI & Input Mapping
