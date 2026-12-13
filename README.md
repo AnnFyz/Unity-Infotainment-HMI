@@ -30,9 +30,12 @@ git clone https://github.com/AnnFyz/Unity-Infotainment-HMI.git
 
 The navigation follows the [Model–View–Presenter (MVP) pattern](https://learn.unity.com/tutorial/build-a-modular-codebase-with-mvc-and-mvp-programming-patterns). `IInputSource` decouples serial input from the UI; a custom virtual device maps hardware events to the same Input System actions used by the keyboard. `NavigationPresenter` manages navigation state and delegates visual updates to the views.
 
+![Architecture Diagram](Documentation/ArchitectureDiagram.svg)
+
 ## HMI & Input Mapping
 
-Inspired by the modular, data-driven approach of the [Unity Industry HMI template](https://unity.com/blog/unity-industry-hmi-template-for-embedded-systems), the project separates feature content from presentation. `FeatureData` and `FeaturePageData` ScriptableObjects supply content to reusable UXML templates through [UI Toolkit runtime data binding](https://docs.unity.com/en-us/engine/6000.7/manual/best-practice-guides/bpg-uiad-index/data-binding). New page content can be configured independently of the navigation logic and of reusable UXML templates
+Inspired by the modular, data-driven app
+ach of the [Unity Industry HMI template](https://unity.com/blog/unity-industry-hmi-template-for-embedded-systems), the project separates feature content from presentation. `FeatureData` and `FeaturePageData` ScriptableObjects supply content to reusable UXML templates through [UI Toolkit runtime data binding](https://docs.unity.com/en-us/engine/6000.7/manual/best-practice-guides/bpg-uiad-index/data-binding). New page content can be configured independently of the navigation logic and of reusable UXML templates
 Five tabs (Home, Map, Music, Vehicle, Settings) share a four-cell layout. Focus and expanded-cell styling provide visual feedback.
 
 | Rotary board | Keyboard | Action | Function |
